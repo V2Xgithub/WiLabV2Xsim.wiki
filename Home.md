@@ -9,18 +9,4 @@ The code runs correctly with Matlab versions from 2021b at least.
 There are problems with version 2016b and earlier. With the versions in between, some minor corrections would be required.
 The Statistics and Machine Learning Toolbox™ is needed for the simulation and generation of 3GPP a-periodic traffic.
 
-For Octave compatible version, please see the branch Octave-version.
-
-## 2. Tutorial
-### 2.1 Quick start
-
-### 2.2 Parameters
-
-### 2.3 Output
-
-[explanation of output file format](Output-File-Format-Description)
-
-### 2.n Simulation with SUMO
-This part is under consideration...
-
-Before using this part, [additional settings](How-To-Link-SUMO) should be done first.
+For Octave compatible version, please see the branch Octave-version
