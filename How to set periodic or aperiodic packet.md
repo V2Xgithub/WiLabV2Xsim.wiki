@@ -1,4 +1,4 @@
-# How to set periodic or aperiodic traffic
+# How to set periodic or aperiodic packet
 ## 1 Introduction
 In WiLabV2Xsim, the packet generation interval is a summation of two parts, which are "Deterministic Part (DP)" and "Random Part (RP)". The DP would be initialized at the beginning of the simulation and would not change anymore during the simulation. While the RP would be changed each time the packet was generated.
 
