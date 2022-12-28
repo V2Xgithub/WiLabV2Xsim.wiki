@@ -47,7 +47,7 @@ A random number from exponential distribution with average value **generationInt
 
 - **generationInterval**=0.2;
 - **variabilityGenerationInterval**=0.1;  
-    - Note: With this settings, this parameter for LTE or NR vehicle would treated as 0
+    - Note: With this settings, this parameter for LTE or NR vehicle would be treated as 0
 - **generationIntervalAverageRandomPart**=0
 
 
@@ -68,5 +68,5 @@ A random number from exponential distribution with average value **generationInt
 
 - **generationInterval**=0.2;
 - **variabilityGenerationInterval**=0.1;
-    - Note: With this settings, this parameter for LTE or NR vehicle would treated as 0
+    - Note: With this settings, this parameter for LTE or NR vehicle would be treated as 0
 - **generationIntervalAverageRandomPart**=0.1
