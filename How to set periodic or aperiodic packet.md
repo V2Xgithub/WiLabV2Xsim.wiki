@@ -3,6 +3,7 @@
 In WiLabV2Xsim, the packet generation interval is a summation of two parts, which are "Deterministic Part (DP)" and "Random Part (RP)". The DP would be initialized at the beginning of the simulation and would not change anymore during the simulation. While the RP would be changed each time the packet was generated.
 
 ## 2 Parameters
+The parameters mentioned in this section could be passed into the simulator through config file or as arguments, please see [2.2 Parameters](2.-Tutorial.md)
 ### 2.1 Unit and default values of parameters
 |Parameter|Unit|Default value|
 |---|---|---|
