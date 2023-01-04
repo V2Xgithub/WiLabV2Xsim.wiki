@@ -2,7 +2,7 @@
 This page explains the output parameters and associated output files. The default output folder is **Output** which would be build at your "[Current Folder](https://www.mathworks.com/help/matlab/ref/pwd.html)" of MatLab. And you could reset it with parameter **outputFolder**.
 
 The following table gives the related output parameters and the output files' name. You could set the parameters as **true** or **false** to activate or deactivate the output. About how to set the parameters, please check [Tutorial page
-](2.-Tutorial.md#22-parameters).
+](2.-Tutorial#22-parameters).
 
 |Parameter Name|Output File|Note|
 |---|---|---|

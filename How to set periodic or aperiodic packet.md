@@ -1,9 +1,11 @@
 # How to set periodic or aperiodic packet
 ## 1 Introduction
-In WiLabV2Xsim, the packet generation interval is a summation of two parts, which are "Deterministic Part (DP)" and "Random Part (RP)". The DP would be initialized at the beginning of the simulation and would not change anymore during the simulation. While the RP would be changed each time the packet was generated.
+In WiLabV2Xsim, the packet generation interval is a summation of two parts, which are "Deterministic Part (DP)" and "Random Part (RP)". The DP would be initialized at the beginning of the simulation and would not change anymore during the simulation. While the RP would be changed each time the packet was generated. 
+
+Some data traffic models could be found in [3GPP TR 37.885 V15.3.0 (2019-06)](https://www.3gpp.org/ftp//Specs/archive/37_series/37.885/37885-f30.zip) 
 
 ## 2 Parameters
-The parameters mentioned in this section could be passed into the simulator through config file or as arguments, please see [2.2 Parameters](2.-Tutorial.md)
+The parameters mentioned in this section could be passed into the simulator through config file or as arguments, please see [2.2 Parameters](2.-Tutorial#22-parameters)
 ### 2.1 Unit and default values of parameters
 |Parameter|Unit|Default value|
 |---|---|---|
@@ -37,7 +39,10 @@ A random number from exponential distribution with average value **generationInt
 > RP = exprnd(**generationIntervalAverageRandomPart**)
 
 ## 3 Settings
-### 3.1 Periodic
+### 3.1 Note
+If the parameter **generationInterval** is not set by users, its default value is equal to the parameter **allocationPeriod** (known as RRI, Resource Reservation Interval).
+
+### 3.2 Periodic
 1. All vehicles have same generation interval
 
 - **generationInterval**=0.1;
@@ -57,7 +62,7 @@ A random number from exponential distribution with average value **generationInt
 - **variabilityGenerationInterval**=-1;
 - Leave others as default
 
-### 3.2 Aperiodic
+### 3.3 Aperiodic
 
 1. All vehicles generate packet aperiodiclly, same DP
 
