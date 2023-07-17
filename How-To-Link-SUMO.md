@@ -17,7 +17,7 @@ More details could be found after SUMO is installed, please check the path:
 E.g.
     > ...\SUMO_installation_directory\tools\contributed\traci4matlab\traci4matlab.jar
 * save this txt file in the preferences directory of Matlab, which can be identified using the **prefdir** command. 
-
+* At last, you may need to restart the Matlab to make the setting available
 
 ## Step 3: Add the traci4matlab directory to your Matlab path
 This step is done automatically in the simulator
