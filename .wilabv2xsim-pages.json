@@ -2,7 +2,7 @@
  "source": "docs/wiki of the main repository, copied by tools/wiki/sync.py; edit the pages there",
  "files": {
   "AI-agents.md": "1e12ca3f3b19d2d74ff9c96deb7a8540726cc638e1fd5a566c078023f10d125d",
-  "Changelog.md": "dd6291d615a9e316613b2ddadf6c902b26be56f34d7d839d70513a379e2d2fce",
+  "Changelog.md": "54105a251f190d8c9dbdf5f289e357e0874f52d0ebd6f07f6aef268b438fde9f",
   "Channel.md": "bcf147167352f71ae1839be02ffd20a1fdcae994473f8f328250e5bec596e110",
   "Coexistence.md": "7e362933572e49e566eaf09527b99c344f6946b081a2871281e368d71fe1fc6f",
   "Command-line-and-Python.md": "b4032634ba9a758ecb600e6cd6fb41f077be2d41e4c380d78bd9e61dd8a43116",
